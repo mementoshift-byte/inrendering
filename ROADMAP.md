@@ -262,7 +262,7 @@ For each proof: record hypothesis, prototype, test, actual observation, decision
 | D-008 | Dashboards are separate artifacts created/configured from chat | Agreed / unbuilt | Correct distinction between builder and artifact |
 | D-009 | Single shared renderer/components across surfaces | Agreed / unbuilt | Reuse without per-domain duplication |
 | D-010 | Application-first, learner-authored coding exercises with pauses | Agreed / active | Internalize language constraints by implementation |
-| D-011 | Start with messaging data model before sophisticated renderer | Agreed / next | Fundamental product requirement; reduces rework |
+| D-011 | Start with messaging data model before sophisticated renderer | Superseded as mandatory next step | Must not treat chat as the root of the self-expanding agent command center |
 
 **Open decisions:** Exact anchor persistence representation; frame inheritance/extension semantics; event versus snapshot state persistence; canonical identity namespace; API capability schema and validation library; archive capture and review controls; local vs global cache invalidation; storage design. Choose via experiments, not from speculative elegance.
 
@@ -275,11 +275,11 @@ For each proof: record hypothesis, prototype, test, actual observation, decision
 
 **Code/repo:** [mementoshift-byte/inrendering](https://github.com/mementoshift-byte/inrendering) verified on GitHub (default branch `main`). As of 2026-11-29 its root contains `README.md`, `AGENTS.md`, and `docs/`, with no Next.js scaffold at root. User states all existing repository contents (README.md, AGENTS.md, docs/) are obsolete and must not be used as current architecture or implementation instructions. Repository remains the intended GitHub remote, but begin a fresh application implementation after cloning; do not delete legacy files without an explicit decision. Local clone, toolchain and application execution not yet verified.
 
-**Active milestone:** Stage 0 first: clone verified GitHub repository locally in VS Code (or Visual Studio if that is user’s installed editor), inspect root and establish Git/Node environment. After local setup, proceed to Stage 1: a message with three independently addressable segments and reply anchors. User writes implementation, assistant guides.explanation, no automatic next exercise.
+**Active milestone:** Fresh local Next.js/TypeScript project runs, including root layout, page, corrected ESM configuration and React controlled input (reported and browser-verified by user, not yet committed to GitHub). No mandatory message-first step. Preserve the precise user-designed mechanisms in [MECHANISMS.md](MECHANISMS.md); actual next implementation must be chosen against those mechanisms, not inferred from generic tutorial ordering.
 
-**Current blockers:** Local PC/editor/Git/Node setup and successful clone are not yet checked. User is traveling and plans to do setup on return.
+**Current blockers:** Local working Next.js files are not visible in the GitHub remote; do not claim remote verification or ask the user to repeat the architecture. Need a verified repository-backed implementation checkpoint before the next durable technical milestone.
 
-**Next session opening:** Read this snapshot and the latest progress entry, then pick up at the last unresolved exercise rather than recapping the entire design.
+**Next session opening:** Read [MECHANISMS.md](MECHANISMS.md) before deriving any next steps; it records causal rules and separations that were repeatedly lost in summary. Reconcile this with the latest working code; never resurrect a superseded chat-first lesson sequence.
 
 ## 11. Context preservation and deliberate decay policy
 
