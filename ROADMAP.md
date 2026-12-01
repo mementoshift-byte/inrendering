@@ -10,15 +10,15 @@
 
 ## 1. Product charter and order of priorities
 
-**Primary:** A personal AI chat and agent hub that adapts to the user and to different tasks, with deep, context-sensitive interaction. The **single MAIN chat** is the durable thinking partner; it draws selectively on the user's semantic research and archive, and captures useful ideas/content in the background. Separate domained agent/task/workflow chats operate with locally resolved capabilities and different human-effort demands.
+**Product premise:** Inrendering is a self-expanding AI agent command center: a functional environment for the user's life and work that grows and adapts through use. The user can establish domains for a webshop, website, personal activity, or new project; create and evolve their own dashboards, workflows, agents, tools, and integrations from within the app. Conversational interaction is a primary control surface, but messaging is not the architectural root. The defining outcome is an operational environment that becomes more capable and personalized as the user uses it.
 
-**Secondary:** The chat or an agent can **construct new persistent dashboards** from the app's available components and functional capabilities. The chat is the *builder/orchestrator*, **not** a dashboard that is converted in place. Dashboards have independent identity, state, layout, permissions, and lifecycle.
+**Messaging roles:** The single **MAIN** conversation is a low-friction content-farming and idea-capture stream: the user can simply talk while walking or thinking; the backend captures useful material, context, relationships, and provenance for later retrieval. **Agent, workflow, and task chats** are a WhatsApp-style team/work interface for doing work: content creation, domain operations, multi-step tasks, automation supervision, and clarification. A complicated workflow or timed automation can open a dedicated temporary chat to work through an issue and that chat can later be discarded. Other conversations persist as needed. The chat is the way to direct and collaborate with agents, not the finished artifact.
 
-**Third but essential:** The same interface renderer and component catalogue work across chat, agent/workflow interfaces, dashboards, and future app compositions. Functional capabilities are also discoverable/composeable through explicit contracts.
+**Self-building functional environments:** A domain can gain an independently usable dashboard or application composition. When that environment needs a new function, the user should be able to work with an AI agent inside Inrendering to add, wire, and authorize that capability, not merely rearrange existing visual widgets. Generative UI, generative applications, messaging, agents, tasks, workflows, and automations belong to one command center. The shared renderer, context-aware frames, layouts, components, and capability contracts are supporting mechanisms rather than separate end products. AI-assisted extension must still respect validation, permissions, and execution boundaries.
 
 **Possible outcomes, not promises:** A personally valuable leverage tool is sufficient success; a reusable application-building architecture and a product for others are further opportunities that must be validated.
 
-**Success criterion:** Building a novel interaction or composing a useful working dashboard should require arranging declared capabilities and components, not rebuilding UI and API integration from scratch.
+**Success criterion:** From inside Inrendering, the user can start or expand a domain, direct an agent to carry out real work, construct a persistent usable workspace/dashboard, and request missing functions that can be integrated safely. The system should become more useful through ordinary use, rather than requiring the user to repeatedly leave it to build bespoke UI and backend glue.
 
 ## 2. Non-negotiable design invariants
 
@@ -168,7 +168,7 @@ Verify: user runs a small function and test, edits it independently, and can exp
 Learning: JavaScript scope/objects/functions, modules, TypeScript basics.
 Note: user previously reported a repository named `inrendering`, but its current contents are **not verified here**.
 
-### Stage 1 — Addressable messaging data model [ ] **NEXT**
+### Stage 1 — Addressable messaging data model [ ] **PLANNED, NOT THE DEFAULT NEXT BUILD**
 
 Output: plain JavaScript model for a message with several stable-ID segments and a reply referencing two distinct segments without duplicating source text.
 Verify: console output or small tests demonstrate identity, references, missing-segment behavior, and separate authored reply content. The learner writes the core.
